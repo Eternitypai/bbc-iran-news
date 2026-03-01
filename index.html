@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BBC 伊朗相关新闻追踪</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 16px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+        
+        .header .stats {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 20px;
+        }
+        
+        .stat-box {
+            background: rgba(255,255,255,0.1);
+            padding: 15px 25px;
+            border-radius: 10px;
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 32px;
+            font-weight: bold;
+            display: block;
+        }
+        
+        .stat-label {
+            font-size: 14px;
+            opacity: 0.8;
+        }
+        
+        .update-time {
+            margin-top: 15px;
+            font-size: 14px;
+            opacity: 0.7;
+        }
+        
+        .news-list {
+            padding: 30px;
+        }
+        
+        .news-item {
+            display: flex;
+            align-items: flex-start;
+            padding: 20px;
+            border-bottom: 1px solid #eee;
+            transition: background 0.3s;
+        }
+        
+        .news-item:hover {
+            background: #f8f9fa;
+        }
+        
+        .news-item:last-child {
+            border-bottom: none;
+        }
+        
+        .news-number {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            flex-shrink: 0;
+            margin-right: 15px;
+        }
+        
+        .news-content {
+            flex: 1;
+        }
+        
+        .news-title {
+            color: #1a1a2e;
+            text-decoration: none;
+            font-size: 16px;
+            line-height: 1.5;
+            display: block;
+            margin-bottom: 5px;
+        }
+        
+        .news-title:hover {
+            color: #667eea;
+        }
+        
+        .news-source {
+            font-size: 12px;
+            color: #888;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        
+        .footer {
+            background: #f8f9fa;
+            padding: 20px;
+            text-align: center;
+            font-size: 14px;
+            color: #666;
+        }
+        
+        .footer a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        
+        @media (max-width: 600px) {
+            .header h1 {
+                font-size: 22px;
+            }
+            
+            .stats {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .news-list {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📰 BBC 伊朗相关新闻追踪</h1>
+            <div class="stats">
+                <div class="stat-box">
+                    <span class="stat-number">13</span>
+                    <span class="stat-label">伊朗相关新闻</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number">308</span>
+                    <span class="stat-label">总新闻数</span>
+                </div>
+            </div>
+            <div class="update-time">⏰ 最后更新：2026-03-01 11:11:37</div>
+        </div>
+        
+        <div class="news-list">
+            
+        <div class="news-item">
+            <span class="news-number">1</span>
+            <div class="news-content">
+                <a href="https://www.bbc.com/news/articles/c3gdnpjvj4ko" target="_blank" class="news-title">Ayatollah Khamenei's iron grip on power in Iran comes to an end</a>
+                <span class="news-source">BBC News</span>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <span class="news-number">2</span>
+            <div class="news-content">
+                <a href="https://www.bbc.com/news/articles/c98g91wgdd8o" target="_blank" class="news-title">Analysis: This is an extraordinary moment Iran has been preparing for</a>
+                <span class="news-source">BBC News</span>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <span class="news-number">3</span>
+            <div class="news-content">
+                <a href="https://www.bbc.com/news/articles/c5yj9kr31y7o" target="_blank" class="news-title">How the world has reacted to US and Israeli strikes on Iran</a>
+                <span class="news-source">BBC News</span>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <span class="news-number">4</span>
+            <div class="news-content">
+                <a href="https://www.bbc.com/news/videos/clyv5rnd8r0o" target="_blank" class="news-title">How US-Israel strikes on Iran unfoldedIran launched retaliatory attacks in the Middle East after US-Israel strikes across the country.Middle East</a>
+                <span class="news-source">BBC News</span>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <span class="news-number">5</span>
+            <div class="news-content">
+                <a href="https://www.bbc.com/news/videos/clyxdvd1xj1o" target="_blank" class="news-title">What's unfolded in the Middle East so far, and what could come nextChief international correspondent Lyse Doucet looks at the immediate impact of the US-Israeli strikes on Iran.World</a>
+                <span class="news-source">BBC News</span>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <span class="news-number">6</span>
+            <div class="news-content">
+                <a href="https://www.bbc.com/news/videos/cwykxg7dngeo" target="_blank" class="news-title">BBC's Sarah Smith on Trump's ambitions for the assault on IranThe BBC's Sarah Smith takes a look at Donald Trump's possible ambitions with this latest assault on Iran.World</a>
+                <span class="news-source">BBC News</span>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <span class="news-number">7</span>
+            <div class="news-content">
+                <a href="https://www.bbc.com/news/articles/c626ljyvmg3o" target="_blank" class="news-title">Is the US at war? What to know about the strikes on IranWhat we know so far about the US-Israeli strikes against Iran and what might come next.</a>
+                <span class="news-source">BBC News</span>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <span class="news-number">8</span>
+            <div class="news-content">
+                <a href="https://www.bbc.com/news/articles/cn0z9012291o" target="_blank" class="news-title">Analysis: A dangerous moment, but US and Israel see opportunity not to be missedIsrael and the US believe Iran's regime is vulnerable, dealing with an economic crisis and the aftermath of protests.</a>
+                <span class="news-source">BBC News</span>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <span class="news-number">9</span>
+            <div class="news-content">
+                <a href="https://www.bbc.com/news/articles/c4g0pnnj8xyo" target="_blank" class="news-title">US and Israeli strikes on Iran in mapsIsrael and the US have launched strikes across Iran, with Iran retaliating with strikes across the region.</a>
+                <span class="news-source">BBC News</span>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <span class="news-number">10</span>
+            <div class="news-content">
+                <a href="https://www.bbc.com/news/articles/c1l7rvqq51eo" target="_blank" class="news-title">Iran says US and Israel strikes hit school, killing 108There is no confirmation by the US or Israel of the strike on the school located near elite military troops.</a>
+                <span class="news-source">BBC News</span>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <span class="news-number">11</span>
+            <div class="news-content">
+                <a href="https://www.bbc.com/news/articles/c70n9wlkx3lo" target="_blank" class="news-title">Iran's Supreme Leader killed in joint US Israeli strikes, Trump says</a>
+                <span class="news-source">BBC News</span>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <span class="news-number">12</span>
+            <div class="news-content">
+                <a href="https://www.bbc.com/news/articles/c8eg97x5446o" target="_blank" class="news-title">Trump calls Starmer as US and Europe diverge on Iran strikes</a>
+                <span class="news-source">BBC News</span>
+            </div>
+        </div>
+        
+        <div class="news-item">
+            <span class="news-number">13</span>
+            <div class="news-content">
+                <a href="https://www.bbc.com/news/articles/c0rjpr575g9o" target="_blank" class="news-title">Flights cancelled as travel warnings issued after strikes on Iran</a>
+                <span class="news-source">BBC News</span>
+            </div>
+        </div>
+        
+        </div>
+        
+        <div class="footer">
+            <p>数据来源：<a href="https://www.bbc.com" target="_blank">BBC.com</a></p>
+            <p style="margin-top:10px;font-size:12px;">自动更新 • GitHub Pages</p>
+        </div>
+    </div>
+</body>
+</html>
